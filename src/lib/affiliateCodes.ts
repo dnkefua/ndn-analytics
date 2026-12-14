@@ -112,6 +112,169 @@ const AFFILIATE_CODES: Record<string, AffiliateCodeEntry> = {
     notes: 'Tiered commissions, no cap. Gives audience $350 free trial (vs $300 standard). ' +
            'Apply via CJ Affiliate. Approval is website-content-reviewed.',
   },
+
+  // ── Diaspora Remittances & Travel (The Diaspora App & AfriPath) ────────────
+  wise: {
+    platform: 'Wise Affiliate Program (via Partnerize)',
+    registered: false,
+    code: null,
+    registrationUrl: 'https://wise.com/gb/affiliate-program/',
+    dashboardUrl: 'https://console.partnerize.com',
+    paramKey: 'ref',
+    notes: '£10 personal / £50+ business per qualifying cross-currency transfer. Ideal for The Diaspora App & AfriPath.',
+  },
+
+  worldremit: {
+    platform: 'WorldRemit Affiliate (via CJ / FlexOffers)',
+    registered: false,
+    code: null,
+    registrationUrl: 'https://www.worldremit.com/en/about-us/affiliates',
+    dashboardUrl: 'https://members.cj.com',
+    paramKey: 'ref',
+    notes: 'Approx. £30 CPA per qualifying first transfer to Africa & diaspora corridors.',
+  },
+
+  remitly: {
+    platform: 'Remitly Affiliate / Global Ambassador (via Impact)',
+    registered: false,
+    code: null,
+    registrationUrl: 'https://www.remitly.com/us/en/ambassador',
+    dashboardUrl: 'https://app.impact.com',
+    paramKey: 'irclickid',
+    notes: '$5–$20+ CPA per first-time transfer (higher in Global Ambassador tier).',
+  },
+
+  lemfi: {
+    platform: 'LemFi Diaspora Ambassador Program',
+    registered: false,
+    code: null,
+    registrationUrl: 'https://lemfi.com/en-us/referral',
+    dashboardUrl: 'https://lemfi.com',
+    paramKey: 'ref',
+    notes: 'High-converting African diaspora remittance corridors (Cameroon, Nigeria, Ghana, Kenya).',
+  },
+
+  airalo: {
+    platform: 'Airalo eSIM Affiliate (via Impact / CJ)',
+    registered: false,
+    code: null,
+    registrationUrl: 'https://www.airalo.com/partner-with-us/affiliate-partners',
+    dashboardUrl: 'https://app.impact.com',
+    paramKey: 'irclickid',
+    notes: '10%+ commission on new eSIM data packs for diaspora travelers & AfriPath users.',
+  },
+
+  // ── Crypto P2P Exchanges & Hardware Wallets (NDN P2P Scanner) ──────────────
+  okx: {
+    platform: 'OKX Affiliate Program',
+    registered: false,
+    code: null,
+    registrationUrl: 'https://www.okx.com/affiliates',
+    dashboardUrl: 'https://www.okx.com/affiliates',
+    paramKey: 'channelId',
+    notes: '40%–50% lifetime recurring trading-fee rev-share. Strong P2P liquidity.',
+  },
+
+  bybit: {
+    platform: 'Bybit Affiliate Program',
+    registered: false,
+    code: null,
+    registrationUrl: 'https://affiliates.bybit.com',
+    dashboardUrl: 'https://affiliates.bybit.com',
+    paramKey: 'affiliate_id',
+    notes: 'Up to 50% trading-fee rev-share + deposit CPA tiers.',
+  },
+
+  binance: {
+    platform: 'Binance Affiliate Program',
+    registered: false,
+    code: null,
+    registrationUrl: 'https://www.binance.com/en/activity/affiliate',
+    dashboardUrl: 'https://www.binance.com/en/activity/affiliate',
+    paramKey: 'ref',
+    notes: '40%–50% spot/futures trading-fee rev-share. High match for NDN P2P Scanner.',
+  },
+
+  ledger: {
+    platform: 'Ledger Hardware Wallet Affiliate',
+    registered: false,
+    code: null,
+    registrationUrl: 'https://affiliate.ledger.com',
+    dashboardUrl: 'https://affiliate.ledger.com',
+    paramKey: 'r',
+    notes: '10%–15% per hardware wallet sale; ideal security recommendation inside NDN P2P Scanner.',
+  },
+
+  // ── High-Ticket SaaS, Business Stack & Education ───────────────────────────
+  shopify: {
+    platform: 'Shopify Affiliate Program (via Impact)',
+    registered: false,
+    code: null,
+    registrationUrl: 'https://www.shopify.com/affiliates',
+    dashboardUrl: 'https://app.impact.com',
+    paramKey: 'irclickid',
+    notes: '$150+ bounty per paid merchant signup. Bundle into The Diaspora App business onboarding.',
+  },
+
+  hostinger: {
+    platform: 'Hostinger Affiliate Program',
+    registered: false,
+    code: null,
+    registrationUrl: 'https://www.hostinger.com/affiliates',
+    dashboardUrl: 'https://www.hostinger.com/affiliates',
+    paramKey: 'REFERRALCODE',
+    notes: '40%–60% commission ($50–$150+ per annual plan) for SME websites.',
+  },
+
+  coursera: {
+    platform: 'Coursera Affiliate Program (via Impact)',
+    registered: false,
+    code: null,
+    registrationUrl: 'https://about.coursera.org/affiliates/',
+    dashboardUrl: 'https://app.impact.com',
+    paramKey: 'irclickid',
+    notes: '15%–45% commission on courses/specializations. Natural fit for AfriPath applicants.',
+  },
+
+  nordvpn: {
+    platform: 'NordVPN Affiliate Program (via Impact / CJ)',
+    registered: false,
+    code: null,
+    registrationUrl: 'https://nordvpn.com/affiliate/',
+    dashboardUrl: 'https://app.impact.com',
+    paramKey: 'aff_id',
+    notes: '40%–100% initial signup + 30% renewal recurring commission.',
+  },
+
+  elevenlabs: {
+    platform: 'ElevenLabs Affiliate Program (via PartnerStack)',
+    registered: false,
+    code: null,
+    registrationUrl: 'https://elevenlabs.io/affiliates',
+    dashboardUrl: 'https://app.partnerstack.com',
+    paramKey: 'pscd',
+    notes: '22% recurring monthly commission on AI voice/audio subscriptions.',
+  },
+
+  make: {
+    platform: 'Make.com Automation Affiliate (via PartnerStack)',
+    registered: false,
+    code: null,
+    registrationUrl: 'https://www.make.com/en/partners-directory/affiliate',
+    dashboardUrl: 'https://app.partnerstack.com',
+    paramKey: 'pc',
+    notes: '20% recurring commission for 24 months on workflow automation plans.',
+  },
+
+  systeme: {
+    platform: 'Systeme.io Affiliate Program',
+    registered: false,
+    code: null,
+    registrationUrl: 'https://systeme.io/affiliate-program',
+    dashboardUrl: 'https://systeme.io/dashboard',
+    paramKey: 'sa',
+    notes: '60% lifetime recurring commissions on funnel/email marketing plans.',
+  },
 };
 
 export default AFFILIATE_CODES;
@@ -123,16 +286,17 @@ export default AFFILIATE_CODES;
 export function buildAffiliateUrl(
   baseAffiliateUrl: string,
   programKey: keyof typeof AFFILIATE_CODES | string,
-  _fallbackUtm: string,
+  fallbackUtm: string,
 ): string {
   const entry = AFFILIATE_CODES[programKey];
+  const campaign = fallbackUtm || 'aitools';
 
   // Not yet registered — use UTM tracking only (no commission, but analytics work)
   if (!entry || !entry.registered || !entry.code) {
     const url = new URL(baseAffiliateUrl);
     url.searchParams.set('utm_source', 'ndnanalytics');
     url.searchParams.set('utm_medium', 'affiliate_pending');
-    url.searchParams.set('utm_campaign', 'aitools');
+    url.searchParams.set('utm_campaign', campaign);
     return url.toString();
   }
 
@@ -141,7 +305,7 @@ export function buildAffiliateUrl(
   url.searchParams.set(entry.paramKey, entry.code);
   url.searchParams.set('utm_source', 'ndnanalytics');
   url.searchParams.set('utm_medium', 'affiliate');
-  url.searchParams.set('utm_campaign', 'aitools');
+  url.searchParams.set('utm_campaign', campaign);
   return url.toString();
 }
 

@@ -34,7 +34,7 @@ new MutationObserver(releaseGlobalScrollLock).observe(document.documentElement, 
 })
 
 const container = document.getElementById('root')!
-if (container.hasChildNodes()) {
+if (container.firstElementChild) {
   hydrateRoot(
     container,
     <StrictMode>
@@ -44,6 +44,7 @@ if (container.hasChildNodes()) {
     </StrictMode>
   )
 } else {
+  container.innerHTML = ''
   createRoot(container).render(
     <StrictMode>
       <HelmetProvider>

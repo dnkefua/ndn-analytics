@@ -214,13 +214,8 @@ cpSync('dist/news-sitemap.xml', `${FUNCTIONS}/news-sitemap.xml`);
 cpSync('dist/robots.txt', `${FUNCTIONS}/robots.txt`);
 cpSync('dist/llms.txt', `${FUNCTIONS}/llms.txt`);
 
-// These XML/text discovery surfaces are served dynamically by the SSR function
-// so scheduled posts can become discoverable on their publish date without a
-// redeploy. Keep function copies as fallbacks, but remove Hosting copies so
-// rewrites reach the function routes.
-for (const file of ['feed.xml', 'sitemap.xml', 'news-sitemap.xml', 'llms.txt']) {
-  rmSync(`${DIST}/${file}`, { force: true });
-}
+// Keep XML/text discovery surfaces in both dist/ (for Spark static Hosting)
+// and functions/ (as SSR fallbacks if Cloud Functions billing is active).
 
 // CRITICAL SEO FIX: Firebase Hosting serves static files BEFORE rewrites.
 // If Hosting uploads dist/index.html, the homepage "/" is served as the

@@ -11,21 +11,14 @@
     "ignore": [
       "firebase.json",
       "**/.*",
-      "**/node_modules/**",
-      "index.html"
+      "**/node_modules/**"
     ],
     "cleanUrls": true,
     "trailingSlash": false,
     "rewrites": [
       {
-        "source": "/go/**",
-        "function": "affiliateRedirect",
-        "region": "us-central1"
-      },
-      {
         "source": "**",
-        "function": "ssr",
-        "region": "us-central1"
+        "destination": "/index.html"
       }
     ],
     "headers": [
