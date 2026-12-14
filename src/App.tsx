@@ -43,6 +43,8 @@ const AuthorProfile = lazy(() => import('./components/publisher/AuthorProfile'))
 const ProcessPage = lazy(() => import('./components/process/ProcessPage'));
 const FineTuningTeaser = lazy(() => import('./components/products/FineTuningTeaser'));
 const AdminDashboard = lazy(() => import('./components/admin/AdminDashboard'));
+const DealsHub = lazy(() => import('./components/deals/DealsHub'));
+const AffiliateRedirect = lazy(() => import('./components/deals/AffiliateRedirect'));
 const NotFound = lazy(() => import('./components/errors/NotFound'));
 
 function PageTracker() {
@@ -86,6 +88,9 @@ function AnimatedRoutes() {
             <Route path="/blog/:slug"  element={<BlogPost />} />
             <Route path="/pricing"     element={<Navigate to="/contact" replace />} />
             <Route path="/ai-tools"    element={<AIToolsSection />} />
+            <Route path="/deals"       element={<DealsHub />} />
+            <Route path="/apps"        element={<DealsHub />} />
+            <Route path="/go/:slug"    element={<AffiliateRedirect />} />
             <Route path="/ai-products" element={<AIProductsLanding />} />
             <Route path="/blockchain-solutions" element={<BlockchainSolutionsLanding />} />
             <Route path="/google-cloud-ai-consulting" element={<GoogleCloudAILanding />} />

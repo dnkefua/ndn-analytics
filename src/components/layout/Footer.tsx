@@ -10,6 +10,8 @@ const COMPANY_LINKS = [
   ['About', '/about'],
   ['Solutions', '/solutions'],
   ['Technology', '/tech'],
+  ['Partner Deals & Apps', '/deals'],
+  ['AI Tools Directory', '/ai-tools'],
   ['Contact', '/contact'],
   ['Blog', '/blog'],
   ['Editorial Policy', '/editorial-policy'],
@@ -137,6 +139,14 @@ export default function Footer() {
             {['GDPR-Ready', 'HIPAA-Aware', 'Security-First', 'Audit-Friendly'].map(c => (
               <div key={c} style={{ marginBottom: 8, fontSize: '0.85rem', color: 'var(--text-secondary)' }}>{c}</div>
             ))}
+            <div style={{ marginTop: 12 }}>
+              <a
+                href="/policies"
+                style={{ fontSize: '0.85rem', color: 'var(--brand-cyan)', textDecoration: 'none' }}
+              >
+                App Policies &amp; Deletion &rarr;
+              </a>
+            </div>
           </div>
         </div>
 
@@ -167,7 +177,7 @@ export default function Footer() {
         </div>
         <div style={{ borderTop: '1px solid var(--border-subtle)', paddingTop: 24, display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 16 }}>
           <div style={{ fontFamily: "'JetBrains Mono Variable', 'JetBrains Mono', monospace", fontSize: '0.65rem', color: 'var(--text-tertiary)', letterSpacing: '0.1em' }}>
-            © {year} NDN ANALYTICS. ALL RIGHTS RESERVED.
+            © {year} NDN ANALYTICS INC. · 5406 E 23RD ST, TULSA, OK 74114, USA · ALL RIGHTS RESERVED.
           </div>
           <div style={{ fontFamily: "'JetBrains Mono Variable', 'JetBrains Mono', monospace", fontSize: '0.65rem', color: 'var(--text-tertiary)', letterSpacing: '0.08em' }}>
             POWERED BY GOOGLE CLOUD + ETHEREUM
