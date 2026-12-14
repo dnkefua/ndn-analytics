@@ -176,7 +176,10 @@ const STATIC_PAGES = [
   { loc: '/case-studies/pharma-supply-chain-traceability',    lastmod: '2026-04-19', changefreq: 'monthly', priority: '0.65' },
   { loc: '/case-studies/hospital-readmission-prevention',     lastmod: '2026-04-19', changefreq: 'monthly', priority: '0.65' },
 
-  // Out-of-nav but still indexed
+  // Out-of-nav & partner/policy hubs
+  { loc: '/deals',       lastmod: TODAY, changefreq: 'weekly',  priority: '0.85' },
+  { loc: '/apps',        lastmod: TODAY, changefreq: 'weekly',  priority: '0.85' },
+  { loc: '/policies',    lastmod: TODAY, changefreq: 'monthly', priority: '0.5' },
   { loc: '/solutions',   lastmod: TODAY, changefreq: 'monthly', priority: '0.5' },
   { loc: '/tech',        lastmod: TODAY, changefreq: 'monthly', priority: '0.5' },
   { loc: '/ai-tools',    lastmod: TODAY, changefreq: 'monthly', priority: '0.5' },
